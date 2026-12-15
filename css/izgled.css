@@ -219,3 +219,26 @@ button
     border-radius:5px;
     
 }
+/* Bingo */
+.bingo
+{
+    margin: 15px 0;
+}
+
+.bingo td
+{
+    width: 110px;
+    height: 70px;
+    padding: 8px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid #345baa;
+    cursor: pointer;
+}
+
+.bingo td.oznaceno
+{
+    background-color: #345baa;
+    color: white;
+    text-decoration: line-through;
+}
