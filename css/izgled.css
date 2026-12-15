@@ -6,8 +6,8 @@ html
 
 body
 {
-    font-size:12px;
-    font-family: Verdana, Arial, sans-serif;
+    font-size:17px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
     color:#484645;
     margin:0;
     line-height:1.6;
@@ -16,6 +16,7 @@ body
 header img
 {
     margin: 10px 0 10px 30px;
+    height: 80px;
 }
 
 header, article
@@ -25,19 +26,29 @@ header, article
     background-color: white;
 }
 
+/* zaobljeni uglovi i sjena */
+header
+{
+    margin-top: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
 nav
 {
     background-color: #345baa;
     padding: 0;
+    border-radius: 0 0 12px 12px;
 }
 
 nav a, nav a:hover, nav a:visited, nav a:active
 
 {
     color:white;
-    padding:10px 20px;
+    padding:12px 20px;
     display:inline-block;
     text-transform:uppercase;
+    font-size:14px;
 }
 
 nav a
@@ -46,10 +57,9 @@ nav a
     text-decoration: none;
 }
 
-nav a:hover
+nav a:hover, nav a.aktivno
 {
-    
-    text-decoration: underline;
+    background-color: #23407a;
 }
 
 nav ul
@@ -79,6 +89,8 @@ nav ul li
     padding: 0;
     min-width: 180px;
     background-color: #23407a;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
     z-index: 10;
 }
 
@@ -97,7 +109,7 @@ nav .podmeni a
     display: block;
 }
 
-.podmeni a:hover
+nav .podmeni a:hover
 {
     background-color: #345baa;
 }
@@ -111,14 +123,17 @@ a, a:hover, a:visited, a:active
 h2, h3
 {
     color: #345baa;
+    font-weight: bold;
 }
 
 article
 {
     padding :20px 40px;
     box-sizing: border-box;
-    
-    border-bottom: 2px solid #345baa;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     min-height:600px;
 }
 
@@ -127,6 +142,7 @@ article img
     float:right;
     margin-right:15px;
     margin-bottom:15px;
+    border-radius: 10px;
 }
 
 footer
@@ -145,7 +161,7 @@ table
 
 td, th
 {
-    font-size:12px;
+    font-size:16px;
     border: solid 1px #6d6c6c;
     padding:5px 3px;
 }
@@ -216,8 +232,15 @@ button
     font-weight:bold;
     border:none;
     padding:10px 30px;
-    border-radius:5px;
-    
+    border-radius:8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+button:hover
+{
+    background-color: #23407a;
 }
 /* Bingo */
 .bingo
@@ -227,8 +250,8 @@ button
 
 .bingo td
 {
-    width: 110px;
-    height: 70px;
+    width: 130px;
+    height: 80px;
     padding: 8px;
     text-align: center;
     background-color: white;
@@ -271,4 +294,90 @@ button
     font-weight: bold;
     font-size: 14px;
     color: #345baa;
+}
+
+/* Whiteboard */
+.toolbar
+{
+    background-color: #e6ecf5;
+    padding: 10px 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.toolbar label
+{
+    width: auto;
+    margin-right: 5px;
+}
+
+.toolbar input, .toolbar button
+{
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.toolbar button
+{
+    padding: 8px 15px;
+}
+
+#board
+{
+    width: 100%;
+    background-color: white;
+    border: 2px solid #345baa;
+    border-radius: 12px;
+    box-sizing: border-box;
+    touch-action: none;
+    cursor: url('../slike/marker.png') 0 30, auto;
+}
+
+/* Pop-up (kao u Kanbanu sa vjezbi) */
+.modal
+{
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-content
+{
+    background: white;
+    width: 320px;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.modal-content h3
+{
+    margin-top: 0;
+}
+
+.modal-content input
+{
+    width: 90%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+.modal-buttons
+{
+    margin-top: 20px;
+}
+
+.modal-buttons button
+{
+    padding: 8px 15px;
+    margin: 0 10px;
 }
