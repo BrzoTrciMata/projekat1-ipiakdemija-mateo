@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Akvarijum - Kursevi IPI</title>
+		<link rel="stylesheet" href="css/izgled.css" type="text/css" />
+        <link rel="icon" href="favicon.ico" />
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    </head>
+    <body>
+        <header>
+			<a href="index.html">
+				<img src="slike/logo-ipi.png" alt="Kursevi IPI">
+			</a>
+			<nav>
+				<ul>
+					<li><a href="index.html">O kursevima</a></li>
+					<li><a href="popis.html">Popis kurseva</a></li>
+					<li><a href="raspored.html">Raspored kurseva</a></li>
+					<li class="padajuci">
+						<a href="StudentFunZone.html" class="aktivno">Student Fun Zone</a>
+						<ul class="podmeni">
+							<li><a href="bingo.html">Bingo</a></li>
+							<li><a href="kviz.html">Kviz</a></li>
+							<li><a href="whiteboard.html">Whiteboard</a></li>
+							<li><a href="visualboard.html">Visual Board</a></li>
+							<li><a href="kanban.html">Kanban</a></li>
+							<li><a href="akvarijum.html">Akvarijum</a></li>
+						</ul>
+					</li>
+					<li><a href="kontakt.html">Kontakt</a></li>
+				</ul>
+			</nav>
+		</header>
+		<article>
+			<h2>Akvarijum</h2>
+			<p>Klikni na ribu ili ukras da ga dodaš u akvarijum. Mišem ih pomjeraš, a pribadača 📌 briše.</p>
+
+			<div class="toolbar izbor">
+				<b>Ribe:</b>
+				<img src="slike/akvarijum/riba-plava.png" alt="Riba plava" class="riba">
+				<img src="slike/akvarijum/riba-zelena.png" alt="Riba zelena" class="riba">
+				<img src="slike/akvarijum/riba-narandzasta.png" alt="Riba narandzasta" class="riba">
+				<img src="slike/akvarijum/riba-roza.png" alt="Riba roza" class="riba">
+				<img src="slike/akvarijum/riba-crvena.png" alt="Riba crvena" class="riba">
+				<img src="slike/akvarijum/riba-balon.png" alt="Riba balon" class="riba">
+				<img src="slike/akvarijum/riba-siva.png" alt="Riba siva" class="riba">
+			</div>
+
+			<div class="toolbar izbor">
+				<b>Biljke i ukrasi:</b>
+				<img src="slike/akvarijum/trava-zelena.png" alt="Zelena trava" class="ukras">
+				<img src="slike/akvarijum/trava-sitna.png" alt="Sitna trava" class="ukras">
+				<img src="slike/akvarijum/koral-roza.png" alt="Roza koral" class="ukras">
+				<img src="slike/akvarijum/koral-narandzasti.png" alt="Narandžasti koral" class="ukras">
+				<img src="slike/akvarijum/kamen.png" alt="Kamen" class="ukras">
+			</div>
+
+			<div class="toolbar">
+				<label for="bojaVode">Boja vode:</label>
+				<input type="color" id="bojaVode" value="#7ec8e3">
+
+				<button id="pngBtn">Snimi kao PNG</button>
+				<button onclick="snimiPDF('akvarijum', 'Akvarijum.pdf')">Snimi kao PDF</button>
+				<button onclick="otvoriMail()">Pošalji mailom</button>
+			</div>
+
+			<div class="toolbar">
+				<button id="zapamtiBtn">Zapamti akvarijum</button>
+				<button id="ocistiBtn">Očisti akvarijum</button>
+				<b>Riba u akvarijumu: <span id="brojRiba">0</span></b>
+			</div>
+
+			<div id="akvarijum">
+				<div class="pijesak"></div>
+			</div>
+		</article>
+
+		<!-- pop-up za slanje mailom -->
+		<div id="mailModal" class="modal">
+			<div class="modal-content">
+				<h3>Pošalji mailom</h3>
+				<input type="email" id="mailInput" placeholder="primjer@mail.com">
+				<div class="modal-buttons">
+					<button onclick="posaljiMail()">Pošalji</button>
+					<button onclick="zatvoriMail()">Poništi</button>
+				</div>
+			</div>
+		</div>
+        <footer>&copy; Internacionalna poslovno-informaciona akademija Tuzla</footer>
+		<script src="js/akvarijum.js"></script>
+		<script src="js/izvoz.js"></script>
+    </body>
+</html>
