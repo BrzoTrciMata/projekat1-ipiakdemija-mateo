@@ -469,3 +469,65 @@ button:hover
     background: none;
     transform: scale(1.2);
 }
+
+/* Kanban (sa vjezbi, prilagodjeno) */
+.board
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: white;
+}
+
+.column
+{
+    background: #e6ecf5;
+    width: 31%;
+    padding: 10px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.column h3
+{
+    margin-top: 0;
+    text-align: center;
+}
+
+.taskList
+{
+    min-height: 250px;
+}
+
+.task
+{
+    background: #fff7a8;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: grab;
+    user-select: none;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.task:active
+{
+    cursor: grabbing;
+}
+
+.dragging
+{
+    opacity: 0.5;
+}
+
+/* dugme "Ocisti" u pop-upu je crveno */
+#clearYes
+{
+    background-color: #e74c3c;
+}
+
+#clearYes:hover
+{
+    background-color: #c0392b;
+}
