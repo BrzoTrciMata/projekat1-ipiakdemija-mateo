@@ -242,3 +242,33 @@ button
     color: white;
     text-decoration: line-through;
 }
+
+/* Kviz */
+.kviz
+{
+    width: 70%;
+    margin: 15px 0;
+}
+
+.kviz td
+{
+    padding: 5px 15px 15px 15px;
+    border: 1px solid #dce5f5;
+}
+
+.kviz label
+{
+    width: auto;
+}
+
+.kviz input[type=checkbox]
+{
+    margin-left: 0;
+}
+
+#result
+{
+    font-weight: bold;
+    font-size: 14px;
+    color: #345baa;
+}
